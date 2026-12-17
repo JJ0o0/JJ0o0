@@ -37,11 +37,11 @@ Uma Voxel Engine feita em C++ usando OpenGL.
 **Tech:** C++
 [📁 Repository](https://github.com/JJ0o0/JotacraftGL)
 
-### GameOfLife
-A Really Cool project about a Playerless Game implemented in C++ with SDL3.
+### GenesisMath
+Standalone C++ math library built from scratch, focused on vectors, matrices, 3D transformations and geometry.
 
 **Tech:** C++
-[📁 Repository](https://github.com/JJ0o0/GameOfLife)
+[📁 Repository](https://github.com/JJ0o0/GenesisMath)
 
 
 <p align="center"><img src="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" /></p>
